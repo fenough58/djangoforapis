@@ -5,3 +5,10 @@ __pycache
 .vscode
 node_modules
 db.sqlite3
+
+.env
+.env.*
+*.pem
+*.p12
+*.pfx
+*.keystore
